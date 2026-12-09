@@ -1,7 +1,5 @@
 # RawSuite - StarStacker
 
-![RawSuite - StarStacker icon](assets/icons/rawsuite-starstacker.png)
-
 RawSuite - StarStacker combines RAW or raster image sequences into star trails with a per-channel **Lighten** blend. The application is implemented in Rust and includes a desktop GUI and a command-line interface.
 
 RAW decoding and development run in-process with the Rust `rawler` library. Image processing, metadata handling, and MP4 encoding also run in-process; the app does not invoke ExifTool, RawTherapee, FFmpeg, or other external processing tools.
